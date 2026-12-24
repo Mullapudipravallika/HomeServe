@@ -1,0 +1,291 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #142b49;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #2878e5;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #34445b;
+  font-weight: 600;
+}
+
+.login-btn,
+.search-box button {
+  border: none;
+  border-radius: 8px;
+  background: #2878e5;
+  color: white;
+  padding: 12px 23px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 100px 8%;
+  background: linear-gradient(120deg, #e9f3ff, #f7faff);
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.tagline {
+  color: #2878e5;
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  color: #142b49;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #2878e5;
+}
+
+.hero-description {
+  color: #617087;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 580px;
+}
+
+.search-box {
+  margin-top: 30px;
+  padding: 8px;
+  display: flex;
+  gap: 10px;
+  max-width: 620px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px #142b4915;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.trust-text {
+  color: #52647c;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.services-section {
+  padding: 80px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2,
+.about-section h2 {
+  color: #142b49;
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.section-heading p:not(.tagline),
+.about-section p:not(.tagline) {
+  color: #68778c;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  padding: 28px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  background: white;
+  transition: 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #142b4912;
+}
+
+.service-icon {
+  font-size: 36px;
+}
+
+.service-card h3 {
+  color: #142b49;
+}
+
+.service-card p {
+  color: #68778c;
+  line-height: 1.6;
+}
+
+.service-card a {
+  color: #2878e5;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.about-section {
+  padding: 65px 8%;
+  text-align: center;
+  background: #f5f8fc;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #142b49;
+  color: white;
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar nav {
+    gap: 12px;
+  }
+
+  .navbar nav a {
+    font-size: 13px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    padding: 70px 6%;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+}
+.service-card button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+.service-card button:hover {
+  background-color: #1d4ed8;
+}
+.booking-form {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-form label {
+  font-weight: 600;
+  color: #334155;
+  text-align: left;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.booking-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+.booking-form button {
+  background: #2563eb;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.booking-form button:hover {
+  background: #1d4ed8;
+}
