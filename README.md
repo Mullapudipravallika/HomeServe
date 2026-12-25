@@ -51,7 +51,5 @@ Add service categories and providers through Django Admin.
 
     .\venv\Scripts\python.exe manage.py test booking
 
-## Project Status
-
-Functional local development and portfolio project.
-Further production security configuration is required before public deployment.
+## Project Status##
+HomeServe is a fully functional full-stack portfolio application demonstrating REST API integration, secure user authentication, service discovery, booking management, and responsive frontend development. Core functionalities have been implemented and tested in a local development environment. Future enhancements include cloud deployment, production-grade security hardening, and scalability optimization. 
